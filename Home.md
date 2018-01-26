@@ -11,7 +11,7 @@ As a [HOMEOWNER], I want:
      
      
 
-Features:
+Implementation Details:
 1. Single Page Web App
 2. Options to define details of house in menu
 3. Compare to data about sold houses in area
@@ -21,6 +21,9 @@ Features:
 Tools: 
 HTML, CSS, Javascript, Google Maps API 
 
+Features:
+- Mapping
+- Estimator
 
 Stretch Goal: User Login, saves data, makes new insights, rank what is valuable to you
 
